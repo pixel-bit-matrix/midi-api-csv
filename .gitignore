@@ -1,0 +1,9 @@
+.mypy_cache/
+.vscode/
+*.bak
+*.swo
+dist/
+node_modules/
+target/
+Thumbs.db
+tmp/
