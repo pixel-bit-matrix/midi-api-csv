@@ -1,0 +1,1 @@
+Transforms JSONL records of MIDI OpenAPI endpoints into sorted CSV rows of method and path pairs. Exits 2 on malformed JSON.
